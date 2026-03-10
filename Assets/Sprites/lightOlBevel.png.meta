@@ -1,0 +1,3172 @@
+fileFormatVersion: 2
+guid: 2af49d740144f864d89a4e02e8a85685
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2985180819384311094
+    second: lightOlBevel_0
+  - first:
+      213: -4427831156335794556
+    second: lightOlBevel_1
+  - first:
+      213: -5324371200436284628
+    second: lightOlBevel_2
+  - first:
+      213: 2058656467899522187
+    second: lightOlBevel_3
+  - first:
+      213: -8217111947402998844
+    second: lightOlBevel_4
+  - first:
+      213: -5040057245917241122
+    second: lightOlBevel_5
+  - first:
+      213: -8908357887624177543
+    second: lightOlBevel_6
+  - first:
+      213: 1785878591064884568
+    second: lightOlBevel_7
+  - first:
+      213: 5372459843322468144
+    second: lightOlBevel_8
+  - first:
+      213: -3386359049428205227
+    second: lightOlBevel_9
+  - first:
+      213: 3801666950676152834
+    second: lightOlBevel_10
+  - first:
+      213: 1928027189571027643
+    second: lightOlBevel_11
+  - first:
+      213: 8917044484841855101
+    second: lightOlBevel_12
+  - first:
+      213: -4581121152606417222
+    second: lightOlBevel_13
+  - first:
+      213: 7290265595344718853
+    second: lightOlBevel_14
+  - first:
+      213: -6267915829892339739
+    second: lightOlBevel_15
+  - first:
+      213: -2781967676998975738
+    second: lightOlBevel_16
+  - first:
+      213: -6104195258607147614
+    second: lightOlBevel_17
+  - first:
+      213: 5754612868695746877
+    second: lightOlBevel_18
+  - first:
+      213: 6008575654468500308
+    second: lightOlBevel_19
+  - first:
+      213: -8261633212894776581
+    second: lightOlBevel_20
+  - first:
+      213: 3564038868306034267
+    second: lightOlBevel_21
+  - first:
+      213: -5035795995397734433
+    second: lightOlBevel_22
+  - first:
+      213: 2995654100150632347
+    second: lightOlBevel_23
+  - first:
+      213: -3617638100372583501
+    second: lightOlBevel_24
+  - first:
+      213: 1575060287659820514
+    second: lightOlBevel_25
+  - first:
+      213: 3531910538609500396
+    second: lightOlBevel_26
+  - first:
+      213: 8522900491378397871
+    second: lightOlBevel_27
+  - first:
+      213: -8632561579117685403
+    second: lightOlBevel_28
+  - first:
+      213: -6872420229038691248
+    second: lightOlBevel_29
+  - first:
+      213: -2580614282353247824
+    second: lightOlBevel_30
+  - first:
+      213: 7811227694613025620
+    second: lightOlBevel_31
+  - first:
+      213: 6175668252660552439
+    second: lightOlBevel_32
+  - first:
+      213: 4035915803760631409
+    second: lightOlBevel_33
+  - first:
+      213: 1732270370863183631
+    second: lightOlBevel_34
+  - first:
+      213: 2706529014103791676
+    second: lightOlBevel_35
+  - first:
+      213: -8321338070155180070
+    second: lightOlBevel_36
+  - first:
+      213: 725389378616815221
+    second: lightOlBevel_37
+  - first:
+      213: -6619424344747453988
+    second: lightOlBevel_38
+  - first:
+      213: -8723429173863886811
+    second: lightOlBevel_39
+  - first:
+      213: -5829780029907840833
+    second: lightOlBevel_40
+  - first:
+      213: 7697260900201616414
+    second: lightOlBevel_41
+  - first:
+      213: -3562502096913446818
+    second: lightOlBevel_42
+  - first:
+      213: -1185125165027836977
+    second: lightOlBevel_43
+  - first:
+      213: 9088882553657241434
+    second: lightOlBevel_44
+  - first:
+      213: -2421678927314262951
+    second: lightOlBevel_45
+  - first:
+      213: -6306495390409492784
+    second: lightOlBevel_46
+  - first:
+      213: 5989345085078452310
+    second: lightOlBevel_47
+  - first:
+      213: -7904187049992748043
+    second: lightOlBevel_48
+  - first:
+      213: 1843322318419600514
+    second: lightOlBevel_49
+  - first:
+      213: 2651433556547445537
+    second: lightOlBevel_50
+  - first:
+      213: -8271710393671357215
+    second: lightOlBevel_51
+  - first:
+      213: -8549194235902725619
+    second: lightOlBevel_52
+  - first:
+      213: -5712469494990152462
+    second: lightOlBevel_53
+  - first:
+      213: -2584913589216698867
+    second: lightOlBevel_54
+  - first:
+      213: -2507003564499875608
+    second: lightOlBevel_55
+  - first:
+      213: -5786718121519371753
+    second: lightOlBevel_56
+  - first:
+      213: 133844563876178960
+    second: lightOlBevel_57
+  - first:
+      213: -8075044828063967052
+    second: lightOlBevel_58
+  - first:
+      213: -5416755203310840068
+    second: lightOlBevel_59
+  - first:
+      213: -2553090600514062586
+    second: lightOlBevel_60
+  - first:
+      213: -7785335923100976365
+    second: lightOlBevel_61
+  - first:
+      213: -3262825412238943588
+    second: lightOlBevel_62
+  - first:
+      213: -8151175902911627552
+    second: lightOlBevel_63
+  - first:
+      213: 5937807738517663871
+    second: lightOlBevel_64
+  - first:
+      213: 3139391368705993226
+    second: lightOlBevel_65
+  - first:
+      213: 8728143667549636300
+    second: lightOlBevel_66
+  - first:
+      213: -3666340602541462134
+    second: lightOlBevel_67
+  - first:
+      213: -2433225338103746485
+    second: lightOlBevel_68
+  - first:
+      213: 5818602318208360260
+    second: lightOlBevel_69
+  - first:
+      213: 5927535634189356359
+    second: lightOlBevel_70
+  - first:
+      213: -5715308621112193436
+    second: lightOlBevel_71
+  - first:
+      213: 1826904762531278663
+    second: lightOlBevel_72
+  - first:
+      213: 5483855694534735964
+    second: lightOlBevel_73
+  - first:
+      213: 6002665217354926466
+    second: lightOlBevel_74
+  - first:
+      213: 1095751554262818051
+    second: lightOlBevel_75
+  - first:
+      213: -547258060639745444
+    second: lightOlBevel_76
+  - first:
+      213: -4275984101449510889
+    second: lightOlBevel_77
+  - first:
+      213: 4468857382759766143
+    second: lightOlBevel_78
+  - first:
+      213: -6066609168849613622
+    second: lightOlBevel_79
+  - first:
+      213: -620924575315561719
+    second: lightOlBevel_80
+  - first:
+      213: -2546674700938710231
+    second: lightOlBevel_81
+  - first:
+      213: -362417198975801083
+    second: lightOlBevel_82
+  - first:
+      213: -8152875792854698394
+    second: lightOlBevel_83
+  - first:
+      213: -8320823392222340434
+    second: lightOlBevel_84
+  - first:
+      213: 592421136555322992
+    second: lightOlBevel_85
+  - first:
+      213: -4083570247978526626
+    second: lightOlBevel_86
+  - first:
+      213: -8575136089404181120
+    second: lightOlBevel_87
+  - first:
+      213: -1385122147187579181
+    second: lightOlBevel_88
+  - first:
+      213: 9119396117313984022
+    second: lightOlBevel_89
+  - first:
+      213: 2490339212336095719
+    second: lightOlBevel_90
+  - first:
+      213: -2606162353881260103
+    second: lightOlBevel_91
+  - first:
+      213: 4721521088934519039
+    second: lightOlBevel_92
+  - first:
+      213: 7210154826097332774
+    second: lightOlBevel_93
+  - first:
+      213: -5816138450199709989
+    second: lightOlBevel_94
+  - first:
+      213: 2532377394546119040
+    second: lightOlBevel_95
+  - first:
+      213: 277435277176488582
+    second: lightOlBevel_96
+  - first:
+      213: -4400518591985841720
+    second: lightOlBevel_97
+  - first:
+      213: -7050419316919925564
+    second: lightOlBevel_98
+  - first:
+      213: -1443915201712312741
+    second: lightOlBevel_99
+  - first:
+      213: -4061664954735223411
+    second: lightOlBevel_100
+  - first:
+      213: -2986273592363809375
+    second: lightOlBevel_101
+  - first:
+      213: 5601341776287839130
+    second: lightOlBevel_102
+  - first:
+      213: -2584079607604507222
+    second: lightOlBevel_103
+  - first:
+      213: 7296299526545589923
+    second: lightOlBevel_104
+  - first:
+      213: 9198506236938035429
+    second: lightOlBevel_105
+  - first:
+      213: -8758791481778234149
+    second: lightOlBevel_106
+  - first:
+      213: 8562064506204744476
+    second: lightOlBevel_107
+  - first:
+      213: -4179958289145607724
+    second: lightOlBevel_108
+  - first:
+      213: 3779063567817096282
+    second: lightOlBevel_109
+  - first:
+      213: 4021287384268874442
+    second: lightOlBevel_110
+  - first:
+      213: 6349504565116522539
+    second: lightOlBevel_111
+  - first:
+      213: 1253086842378980949
+    second: lightOlBevel_112
+  - first:
+      213: -327956351027432122
+    second: lightOlBevel_113
+  - first:
+      213: -297536837176081091
+    second: lightOlBevel_114
+  - first:
+      213: 9027827848336055628
+    second: lightOlBevel_115
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lightOlBevel_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 799
+        width: 65
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2e9466cd18296d0800000000000000
+      internalID: -2985180819384311094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_1
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 799
+        width: 98
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486a231e50f2d82c0800000000000000
+      internalID: -4427831156335794556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_2
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 799
+        width: 130
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23dca95a980c16b0800000000000000
+      internalID: -5324371200436284628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_3
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 703
+        width: 66
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c16bb7621d19c10800000000000000
+      internalID: 2058656467899522187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_4
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 799
+        width: 66
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb0d6f4834f6fd80800000000000000
+      internalID: -8217111947402998844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_5
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 799
+        width: 98
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0287163ae1e0ab0800000000000000
+      internalID: -5040057245917241122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_6
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 799
+        width: 130
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9789c1023b72f5480800000000000000
+      internalID: -8908357887624177543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_7
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 703
+        width: 66
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855c568dd17b8c810800000000000000
+      internalID: 1785878591064884568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_8
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 799
+        width: 66
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037594353cfce8a40800000000000000
+      internalID: 5372459843322468144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_9
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 799
+        width: 98
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55107e0e26c3101d0800000000000000
+      internalID: -3386359049428205227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_10
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 799
+        width: 130
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202056513fb32c430800000000000000
+      internalID: 3801666950676152834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_11
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 703
+        width: 65
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb20da7838ab1ca10800000000000000
+      internalID: 1928027189571027643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 703
+        width: 65
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78da55e6b4bfbb70800000000000000
+      internalID: 8917044484841855101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_13
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 703
+        width: 98
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abecdd165969c60c0800000000000000
+      internalID: -4581121152606417222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_14
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 703
+        width: 130
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c06c8fee93c2560800000000000000
+      internalID: 7290265595344718853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_15
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 703
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e72835f2c3e309a0800000000000000
+      internalID: -6267915829892339739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_16
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 703
+        width: 98
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f7bd323277469d0800000000000000
+      internalID: -2781967676998975738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_17
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 703
+        width: 130
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5e813f0ca894ba0800000000000000
+      internalID: -6104195258607147614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_18
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 703
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3960823aed7cdf40800000000000000
+      internalID: 5754612868695746877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_19
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 703
+        width: 98
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bb7a219bfb26350800000000000000
+      internalID: 6008575654468500308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_20
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 703
+        width: 130
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf276d86d58c85d80800000000000000
+      internalID: -8261633212894776581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 607
+        width: 65
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ef017b772067130800000000000000
+      internalID: 3564038868306034267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_22
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 575
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfbbf419324d1ab0800000000000000
+      internalID: -5035795995397734433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_23
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 575
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fbb6d4883b29920800000000000000
+      internalID: 2995654100150632347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_24
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 607
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb8f5590519bcdc0800000000000000
+      internalID: -3617638100372583501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_25
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 639
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5c9c19cfcbbd510800000000000000
+      internalID: 1575060287659820514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_26
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 607
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce027480cedd30130800000000000000
+      internalID: 3531910538609500396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_27
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 575
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa29c9437dc674670800000000000000
+      internalID: 8522900491378397871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_28
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 575
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56551072bfaf23880800000000000000
+      internalID: -8632561579117685403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_29
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 607
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ca0fc963240a0a0800000000000000
+      internalID: -6872420229038691248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_30
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 639
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9f80e9bf0df2cd0800000000000000
+      internalID: -2580614282353247824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_31
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 607
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4535a1dd33e076c60800000000000000
+      internalID: 7811227694613025620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_32
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 575
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f25d724e8164b550800000000000000
+      internalID: 6175668252660552439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_33
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 575
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e99825a04720830800000000000000
+      internalID: 4035915803760631409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_34
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 607
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07fb3e69b24a0810800000000000000
+      internalID: 1732270370863183631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_35
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 639
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38d1fb6cc58f8520800000000000000
+      internalID: 2706529014103791676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_36
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 575
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad747701d1ba48c80800000000000000
+      internalID: -8321338070155180070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_37
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 575
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57eeb4cebc9111a00800000000000000
+      internalID: 725389378616815221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_38
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 575
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd151c131a41324a0800000000000000
+      internalID: -6619424344747453988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 511
+        width: 65
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5205094926720f680800000000000000
+      internalID: -8723429173863886811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_40
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 511
+        width: 98
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb05da643f5781fa0800000000000000
+      internalID: -5829780029907840833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_41
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 511
+        width: 130
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e145504c10a22da60800000000000000
+      internalID: 7697260900201616414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_42
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 415
+        width: 66
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58c3e1c7337f8ec0800000000000000
+      internalID: -3562502096913446818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_43
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 511
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbb32401f69d8fe0800000000000000
+      internalID: -1185125165027836977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_44
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 511
+        width: 98
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f2cff0782322e70800000000000000
+      internalID: 9088882553657241434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_45
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 511
+        width: 130
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9546261a8d7746ed0800000000000000
+      internalID: -2421678927314262951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_46
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 415
+        width: 66
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6f00d0bd3da78a0800000000000000
+      internalID: -6306495390409492784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_47
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 511
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65835593f9d6e1350800000000000000
+      internalID: 5989345085078452310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_48
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 511
+        width: 98
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f380f691cfae4290800000000000000
+      internalID: -7904187049992748043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_49
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 511
+        width: 130
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28423fbd1ebc49910800000000000000
+      internalID: 1843322318419600514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_50
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 415
+        width: 65
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123af8395c8cbc420800000000000000
+      internalID: 2651433556547445537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 415
+        width: 65
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ecef4ce83bf43d80800000000000000
+      internalID: -8271710393671357215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_52
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 415
+        width: 98
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02733553292b5980800000000000000
+      internalID: -8549194235902725619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_53
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 415
+        width: 130
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc5bd0a24b39b0b0800000000000000
+      internalID: -5712469494990152462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_54
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 415
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e98ab39ca802cd0800000000000000
+      internalID: -2584913589216698867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_55
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 415
+        width: 98
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8c85f6a85553dd0800000000000000
+      internalID: -2507003564499875608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_56
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 415
+        width: 130
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71aa58f178271bfa0800000000000000
+      internalID: -5786718121519371753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_57
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 415
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ce4f4fbe28bd100800000000000000
+      internalID: 133844563876178960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_58
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 415
+        width: 98
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b854e5238dafef80800000000000000
+      internalID: -8075044828063967052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_59
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 415
+        width: 130
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6986f77d1d3d4b0800000000000000
+      internalID: -5416755203310840068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 319
+        width: 65
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60778fc20a9919cd0800000000000000
+      internalID: -2553090600514062586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_61
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 287
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b7a76f93ee4f390800000000000000
+      internalID: -7785335923100976365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_62
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 287
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a5163239d18b2d0800000000000000
+      internalID: -3262825412238943588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_63
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 319
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee7a3df3b431ee80800000000000000
+      internalID: -8151175902911627552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_64
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 351
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7039e6ada4576250800000000000000
+      internalID: 5937807738517663871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_65
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 319
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ae5ae01db519b20800000000000000
+      internalID: 3139391368705993226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_66
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 287
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc60fd40c68902970800000000000000
+      internalID: 8728143667549636300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_67
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 287
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8dace7a5aa8e1dc0800000000000000
+      internalID: -3666340602541462134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_68
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 319
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40b8df52727b3ed0800000000000000
+      internalID: -2433225338103746485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_69
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 351
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44fd21aeaf3dfb050800000000000000
+      internalID: 5818602318208360260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_70
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 319
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d835df046d24250800000000000000
+      internalID: 5927535634189356359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_71
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 287
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e41e017152fa0b0800000000000000
+      internalID: -5715308621112193436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_72
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 287
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f6521c3387a5910800000000000000
+      internalID: 1826904762531278663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_73
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 319
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58fe3013b19a1c40800000000000000
+      internalID: 5483855694534735964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_74
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 351
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28988023630cd4350800000000000000
+      internalID: 6002665217354926466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_75
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 287
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ddae9ab34e43f00800000000000000
+      internalID: 1095751554262818051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_76
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 287
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a491f71bfb768f0800000000000000
+      internalID: -547258060639745444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_77
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 223
+        width: 65
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71052e76d17a8a4c0800000000000000
+      internalID: -4275984101449510889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_78
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 223
+        width: 98
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f781743dc12940e30800000000000000
+      internalID: 4468857382759766143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_79
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 223
+        width: 130
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc479b6a131fcba0800000000000000
+      internalID: -6066609168849613622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_80
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 127
+        width: 66
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903710873680267f0800000000000000
+      internalID: -620924575315561719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_81
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 223
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923f2143ad468acd0800000000000000
+      internalID: -2546674700938710231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_82
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 223
+        width: 98
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5092e8a4a7f68faf0800000000000000
+      internalID: -362417198975801083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_83
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 223
+        width: 130
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666b30589aa2bde80800000000000000
+      internalID: -8152875792854698394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_84
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 127
+        width: 66
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa93dbd53f768c80800000000000000
+      internalID: -8320823392222340434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_85
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 223
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e20d982e3b83800800000000000000
+      internalID: 592421136555322992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_86
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 223
+        width: 98
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58d2e1ce7e3457c0800000000000000
+      internalID: -4083570247978526626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_87
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 223
+        width: 130
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0857e62e82ffef880800000000000000
+      internalID: -8575136089404181120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_88
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 127
+        width: 65
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6ab5eeebe07cce0800000000000000
+      internalID: -1385122147187579181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_89
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 127
+        width: 65
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616939ab37a9e8e70800000000000000
+      internalID: 9119396117313984022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_90
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 127
+        width: 98
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1e489b1567f8220800000000000000
+      internalID: 2490339212336095719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_91
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 127
+        width: 130
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf59eda52d05dbd0800000000000000
+      internalID: -2606162353881260103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_92
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 127
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff025792a66368140800000000000000
+      internalID: 4721521088934519039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_93
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 127
+        width: 98
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62299110d9d9f0460800000000000000
+      internalID: 7210154826097332774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_94
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 127
+        width: 130
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6fa5f05ece84fa0800000000000000
+      internalID: -5816138450199709989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_95
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 127
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081962fb2dfc42320800000000000000
+      internalID: 2532377394546119040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_96
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 127
+        width: 98
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68244482ae5a9d300800000000000000
+      internalID: 277435277176488582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_97
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 127
+        width: 130
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c98e21d7a73ee2c0800000000000000
+      internalID: -4400518591985841720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_98
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 31
+        width: 65
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c48f696cf0e72e90800000000000000
+      internalID: -7050419316919925564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_99
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 0
+        width: 98
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ea62436ce26fbe0800000000000000
+      internalID: -1443915201712312741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_100
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 0
+        width: 66
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d9a584e3112a7c0800000000000000
+      internalID: -4061664954735223411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_101
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 31
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5860d5dff9e86d0800000000000000
+      internalID: -2986273592363809375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_102
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 63
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9331391ba6fbbd40800000000000000
+      internalID: 5601341776287839130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_103
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 31
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad0765b941832cd0800000000000000
+      internalID: -2584079607604507222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_104
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 0
+        width: 98
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6c99e03c9a14560800000000000000
+      internalID: 7296299526545589923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_105
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 0
+        width: 66
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e028eccfa8a7af70800000000000000
+      internalID: 9198506236938035429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_106
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 31
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc14eaad85827680800000000000000
+      internalID: -8758791481778234149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_107
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 63
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b605cfd4092d670800000000000000
+      internalID: 8562064506204744476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_108
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 31
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9c687151ecdf5c0800000000000000
+      internalID: -4179958289145607724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_109
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 0
+        width: 98
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cbb57ea4ee17430800000000000000
+      internalID: 3779063567817096282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_110
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 0
+        width: 66
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac22b1ff19b7ec730800000000000000
+      internalID: 4021287384268874442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_111
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 31
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20dd77c2c8fd1850800000000000000
+      internalID: 6349504565116522539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_112
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 63
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e07b018dbd36110800000000000000
+      internalID: 1253086842378980949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_113
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 0
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6453d23bf6dd27bf0800000000000000
+      internalID: -327956351027432122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_114
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 0
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35c680b2dfeedbf0800000000000000
+      internalID: -297536837176081091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lightOlBevel_115
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 0
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d1379b899494d70800000000000000
+      internalID: 9027827848336055628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lightOlBevel_0: -2985180819384311094
+      lightOlBevel_1: -4427831156335794556
+      lightOlBevel_10: 3801666950676152834
+      lightOlBevel_100: -4061664954735223411
+      lightOlBevel_101: -2986273592363809375
+      lightOlBevel_102: 5601341776287839130
+      lightOlBevel_103: -2584079607604507222
+      lightOlBevel_104: 7296299526545589923
+      lightOlBevel_105: 9198506236938035429
+      lightOlBevel_106: -8758791481778234149
+      lightOlBevel_107: 8562064506204744476
+      lightOlBevel_108: -4179958289145607724
+      lightOlBevel_109: 3779063567817096282
+      lightOlBevel_11: 1928027189571027643
+      lightOlBevel_110: 4021287384268874442
+      lightOlBevel_111: 6349504565116522539
+      lightOlBevel_112: 1253086842378980949
+      lightOlBevel_113: -327956351027432122
+      lightOlBevel_114: -297536837176081091
+      lightOlBevel_115: 9027827848336055628
+      lightOlBevel_12: 8917044484841855101
+      lightOlBevel_13: -4581121152606417222
+      lightOlBevel_14: 7290265595344718853
+      lightOlBevel_15: -6267915829892339739
+      lightOlBevel_16: -2781967676998975738
+      lightOlBevel_17: -6104195258607147614
+      lightOlBevel_18: 5754612868695746877
+      lightOlBevel_19: 6008575654468500308
+      lightOlBevel_2: -5324371200436284628
+      lightOlBevel_20: -8261633212894776581
+      lightOlBevel_21: 3564038868306034267
+      lightOlBevel_22: -5035795995397734433
+      lightOlBevel_23: 2995654100150632347
+      lightOlBevel_24: -3617638100372583501
+      lightOlBevel_25: 1575060287659820514
+      lightOlBevel_26: 3531910538609500396
+      lightOlBevel_27: 8522900491378397871
+      lightOlBevel_28: -8632561579117685403
+      lightOlBevel_29: -6872420229038691248
+      lightOlBevel_3: 2058656467899522187
+      lightOlBevel_30: -2580614282353247824
+      lightOlBevel_31: 7811227694613025620
+      lightOlBevel_32: 6175668252660552439
+      lightOlBevel_33: 4035915803760631409
+      lightOlBevel_34: 1732270370863183631
+      lightOlBevel_35: 2706529014103791676
+      lightOlBevel_36: -8321338070155180070
+      lightOlBevel_37: 725389378616815221
+      lightOlBevel_38: -6619424344747453988
+      lightOlBevel_39: -8723429173863886811
+      lightOlBevel_4: -8217111947402998844
+      lightOlBevel_40: -5829780029907840833
+      lightOlBevel_41: 7697260900201616414
+      lightOlBevel_42: -3562502096913446818
+      lightOlBevel_43: -1185125165027836977
+      lightOlBevel_44: 9088882553657241434
+      lightOlBevel_45: -2421678927314262951
+      lightOlBevel_46: -6306495390409492784
+      lightOlBevel_47: 5989345085078452310
+      lightOlBevel_48: -7904187049992748043
+      lightOlBevel_49: 1843322318419600514
+      lightOlBevel_5: -5040057245917241122
+      lightOlBevel_50: 2651433556547445537
+      lightOlBevel_51: -8271710393671357215
+      lightOlBevel_52: -8549194235902725619
+      lightOlBevel_53: -5712469494990152462
+      lightOlBevel_54: -2584913589216698867
+      lightOlBevel_55: -2507003564499875608
+      lightOlBevel_56: -5786718121519371753
+      lightOlBevel_57: 133844563876178960
+      lightOlBevel_58: -8075044828063967052
+      lightOlBevel_59: -5416755203310840068
+      lightOlBevel_6: -8908357887624177543
+      lightOlBevel_60: -2553090600514062586
+      lightOlBevel_61: -7785335923100976365
+      lightOlBevel_62: -3262825412238943588
+      lightOlBevel_63: -8151175902911627552
+      lightOlBevel_64: 5937807738517663871
+      lightOlBevel_65: 3139391368705993226
+      lightOlBevel_66: 8728143667549636300
+      lightOlBevel_67: -3666340602541462134
+      lightOlBevel_68: -2433225338103746485
+      lightOlBevel_69: 5818602318208360260
+      lightOlBevel_7: 1785878591064884568
+      lightOlBevel_70: 5927535634189356359
+      lightOlBevel_71: -5715308621112193436
+      lightOlBevel_72: 1826904762531278663
+      lightOlBevel_73: 5483855694534735964
+      lightOlBevel_74: 6002665217354926466
+      lightOlBevel_75: 1095751554262818051
+      lightOlBevel_76: -547258060639745444
+      lightOlBevel_77: -4275984101449510889
+      lightOlBevel_78: 4468857382759766143
+      lightOlBevel_79: -6066609168849613622
+      lightOlBevel_8: 5372459843322468144
+      lightOlBevel_80: -620924575315561719
+      lightOlBevel_81: -2546674700938710231
+      lightOlBevel_82: -362417198975801083
+      lightOlBevel_83: -8152875792854698394
+      lightOlBevel_84: -8320823392222340434
+      lightOlBevel_85: 592421136555322992
+      lightOlBevel_86: -4083570247978526626
+      lightOlBevel_87: -8575136089404181120
+      lightOlBevel_88: -1385122147187579181
+      lightOlBevel_89: 9119396117313984022
+      lightOlBevel_9: -3386359049428205227
+      lightOlBevel_90: 2490339212336095719
+      lightOlBevel_91: -2606162353881260103
+      lightOlBevel_92: 4721521088934519039
+      lightOlBevel_93: 7210154826097332774
+      lightOlBevel_94: -5816138450199709989
+      lightOlBevel_95: 2532377394546119040
+      lightOlBevel_96: 277435277176488582
+      lightOlBevel_97: -4400518591985841720
+      lightOlBevel_98: -7050419316919925564
+      lightOlBevel_99: -1443915201712312741
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
